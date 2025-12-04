@@ -144,6 +144,7 @@ Any files with these extensions are included in the repo analysis.
 
 Example folder structure you can upload
 
+```bash
 infra/
 ├── main.tf
 ├── variables.tf
@@ -155,6 +156,7 @@ infra/
 └── envs/
     └── prod/
         └── backend.tf
+```       
 
 
 Just zip infra/ and upload it.
